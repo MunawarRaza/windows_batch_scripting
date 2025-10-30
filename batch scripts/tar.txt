@@ -1,0 +1,3 @@
+d:
+cd copied
+tar.exe -a -cf t1.zip test

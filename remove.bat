@@ -1,0 +1,1 @@
+del D:\scripts\copied\*.txt

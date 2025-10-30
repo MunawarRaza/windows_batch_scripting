@@ -1,0 +1,5 @@
+@ECHO OFF
+ECHO Copy completed!
+robocopy C:\Sample D:\copied /z
+#robocopy C:\Users\Delia\Desktop\copy1 D:\copy1 /s /z
+PAUSE

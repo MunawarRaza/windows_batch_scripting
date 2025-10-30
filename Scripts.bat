@@ -1,0 +1,1 @@
+powershell Compress-Archive -LiteralPath 'D:\scripts\copied' -DestinationPath "D:\scripts\copied.zip"
